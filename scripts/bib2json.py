@@ -8,6 +8,7 @@ Writes _data/publications.json, talks.json and pub_tags.json. Entry types:
     @journal      (= @article)        @workshop     (= @misc)
     @conference   (= @inproceedings)  @talk         -> talks page
     @underreview  (= @unpublished)    listed without a venue (double-blind)
+    @mastersthesis, @phdthesis, @techreport -> "technical reports" section
 
 Optional link fields (ignored by BibTeX, so the LaTeX CV is unaffected):
     url, doi, arxiv, pdf, code, project, slides, video, poster
@@ -30,6 +31,7 @@ KINDS = {
     "workshop": "workshop", "misc": "workshop",
     "talk": "talk",
     "underreview": "preprint", "unpublished": "preprint",
+    "mastersthesis": "thesis", "phdthesis": "thesis", "techreport": "report",
 }
 
 # what the [bib] button exports, so visitors get types LaTeX understands
@@ -57,7 +59,7 @@ def parse_bib(text):
             fields[name] = value
         i = text.index("}", i) + 1  # closing brace of the entry
         if etype not in ("comment", "string", "preamble"):
-            entries.append({"type": etype, "key": key, "_raw": text[m.start() : i], **fields})
+            entries.append({**fields, "_type": etype, "key": key, "_raw": text[m.start() : i]})
     return entries
 
 
@@ -121,9 +123,14 @@ def clean_bibtex(raw):
 
 
 def to_item(e):
-    kind = KINDS.get(e["type"], "workshop")
-    status = "review" if kind == "preprint" else "published"
-    venue = "" if status == "review" else delatex(e.get("journal") or e.get("booktitle") or e.get("howpublished") or e.get("publisher") or "")
+    kind = KINDS.get(e["_type"], "workshop")
+    status = {"preprint": "review", "thesis": "report", "report": "report"}.get(kind, "published")
+    if status == "review":
+        venue = ""
+    elif status == "report":  # e.g. "M.Tech. Dissertation, Indian Statistical Institute, Kolkata"
+        venue = ", ".join(delatex(e[f]) for f in ("type", "school", "institution") if e.get(f))
+    else:
+        venue = delatex(e.get("journal") or e.get("booktitle") or e.get("howpublished") or e.get("publisher") or "")
     return {
         "key": e["key"],
         "title": delatex(e.get("title", "")),
@@ -145,8 +152,8 @@ def slug(t):
 
 def main():
     entries = parse_bib(BIB.read_text(encoding="utf-8"))
-    is_talk = lambda e: e["type"] == "talk" or "talk" in e.get("keywords", "").lower()
-    order = {"journal": 0, "conference": 1, "workshop": 2, "preprint": 3}
+    is_talk = lambda e: e["_type"] == "talk" or "talk" in e.get("keywords", "").lower()
+    order = {"journal": 0, "conference": 1, "workshop": 2, "preprint": 3, "thesis": 4, "report": 5}
     pubs = sorted((to_item(e) for e in entries if not is_talk(e)), key=lambda p: (-p["year"], order[p["kind"]]))
     talks = sorted((to_item(e) for e in entries if is_talk(e)), key=lambda p: -p["year"])
 

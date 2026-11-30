@@ -4,6 +4,8 @@
 %   @workshop     workshop paper / abstract (howpublished = {...})
 %   @talk         talk, tutorial, lecture   (howpublished = {...})
 %   @underreview  under review: NO venue, keeps it double-blind
+%   @mastersthesis / @phdthesis / @techreport  -> "technical reports" section
+%                 (type = {...}, school/institution = {...})
 % Optional link fields: url, doi, arxiv, pdf, code, project, slides, video, poster
 % Tags for the publications filter: keywords = {RL, Neurosymbolic, ...}
 % The standard types (@article, @inproceedings, @misc, @unpublished) still work too.
@@ -134,6 +136,26 @@
   year         = {2025},
   howpublished = {AI4X International Conference},
   note         = {}
+}
+
+%%% TECHNICAL REPORTS & THESES
+%%%%%%%%%%%%%%%
+@mastersthesis{panda2021mtech,
+  pdf     = {/files/subrat_masters_thesis.pdf},
+  title   = {Strategies for User Allocation and Service Placement in Multi-Access Edge Computing},
+  author  = {Panda, Subrat Prasad},
+  type    = {M.Tech. Dissertation},
+  school  = {Indian Statistical Institute, Kolkata},
+  year    = {2021}
+}
+
+@techreport{panda2016btech,
+  pdf         = {/files/subrat_bachelors_thesis.pdf},
+  title       = {Real-Time Position Control of {DC} Motor using {PID} and Fuzzy Logic Controller},
+  author      = {Gupta, Abhishek and Panda, Subrat Prasad},
+  type        = {B.Tech. Project Report},
+  institution = {National Institute of Technology Silchar},
+  year        = {2016}
 }
 
 %%% TALKS

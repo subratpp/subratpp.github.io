@@ -372,6 +372,30 @@
     "tag_slugs": "edge-ai"
   },
   {
+    "key": "panda2021mtech",
+    "title": "Strategies for User Allocation and Service Placement in Multi-Access Edge Computing",
+    "authors": [
+      {
+        "name": "Subrat Prasad Panda",
+        "me": true
+      }
+    ],
+    "venue": "M.Tech. Dissertation, Indian Statistical Institute, Kolkata",
+    "year": 2021,
+    "kind": "thesis",
+    "status": "report",
+    "note": "",
+    "tags": [],
+    "links": [
+      {
+        "label": "pdf",
+        "href": "/files/subrat_masters_thesis.pdf"
+      }
+    ],
+    "bibtex": "@mastersthesis{panda2021mtech,\n  title   = {Strategies for User Allocation and Service Placement in Multi-Access Edge Computing},\n  author  = {Panda, Subrat Prasad},\n  type    = {M.Tech. Dissertation},\n  school  = {Indian Statistical Institute, Kolkata},\n  year    = {2021}\n}",
+    "tag_slugs": ""
+  },
+  {
     "key": "panda2020dynamic",
     "title": "Dynamic Edge User Allocation with User Specified QoS Preferences",
     "authors": [
@@ -399,5 +423,33 @@
     "links": [],
     "bibtex": "@inproceedings{panda2020dynamic,\n  title={Dynamic Edge User Allocation with User Specified {QoS} Preferences},\n  author={Panda, Subrat Prasad and Ray, Kaustabha and Banerjee, Ansuman},\n  booktitle={International Conference on Service-Oriented Computing},\n  pages={187--197},\n  year={2020},\n  organization={Springer}\n}",
     "tag_slugs": "edge-ai"
+  },
+  {
+    "key": "panda2016btech",
+    "title": "Real-Time Position Control of DC Motor using PID and Fuzzy Logic Controller",
+    "authors": [
+      {
+        "name": "Abhishek Gupta",
+        "me": false
+      },
+      {
+        "name": "Subrat Prasad Panda",
+        "me": true
+      }
+    ],
+    "venue": "B.Tech. Project Report, National Institute of Technology Silchar",
+    "year": 2016,
+    "kind": "report",
+    "status": "report",
+    "note": "",
+    "tags": [],
+    "links": [
+      {
+        "label": "pdf",
+        "href": "/files/subrat_bachelors_thesis.pdf"
+      }
+    ],
+    "bibtex": "@techreport{panda2016btech,\n  title       = {Real-Time Position Control of {DC} Motor using {PID} and Fuzzy Logic Controller},\n  author      = {Gupta, Abhishek and Panda, Subrat Prasad},\n  type        = {B.Tech. Project Report},\n  institution = {National Institute of Technology Silchar},\n  year        = {2016}\n}",
+    "tag_slugs": ""
   }
 ]

@@ -7,6 +7,7 @@
   <li><b>{{ pub | where: "kind", "conference" | size }}</b> conference</li>
   <li><b>{{ pub | where: "kind", "workshop" | size }}</b> workshop</li>
   <li><b>{{ all | where: "status", "review" | size }}</b> under review</li>
+  <li><b>{{ all | where: "status", "report" | size }}</b> technical reports</li>
 </ul>
 <p class="muted side-note">{{ years.first }}–{{ years.last }}</p>
 

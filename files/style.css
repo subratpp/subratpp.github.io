@@ -419,6 +419,7 @@ pre { background: var(--code-bg); padding: 1rem; border-radius: 6px; overflow-x:
     grid-template-areas: "published review"; column-gap: 2.5rem; align-items: start;
   }
   .pubs-published { grid-area: published; }
+  .pubs-reports { grid-column: 1; }
   .pubs-review {
     grid-area: review; position: sticky; top: 1.5rem;
     max-height: calc(100vh - 3rem); overflow-y: auto; scrollbar-width: thin;
