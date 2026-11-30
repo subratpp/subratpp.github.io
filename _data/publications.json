@@ -383,7 +383,7 @@
     "venue": "M.Tech. Dissertation, Indian Statistical Institute, Kolkata",
     "year": 2021,
     "kind": "thesis",
-    "status": "report",
+    "status": "published",
     "note": "",
     "tags": [],
     "links": [
@@ -437,10 +437,10 @@
         "me": true
       }
     ],
-    "venue": "B.Tech. Project Report, National Institute of Technology Silchar",
+    "venue": "B.Tech. Final Year Project, National Institute of Technology Silchar",
     "year": 2016,
-    "kind": "report",
-    "status": "report",
+    "kind": "thesis",
+    "status": "published",
     "note": "",
     "tags": [],
     "links": [
@@ -449,7 +449,7 @@
         "href": "/files/subrat_bachelors_thesis.pdf"
       }
     ],
-    "bibtex": "@techreport{panda2016btech,\n  title       = {Real-Time Position Control of {DC} Motor using {PID} and Fuzzy Logic Controller},\n  author      = {Gupta, Abhishek and Panda, Subrat Prasad},\n  type        = {B.Tech. Project Report},\n  institution = {National Institute of Technology Silchar},\n  year        = {2016}\n}",
+    "bibtex": "@mastersthesis{panda2016btech,\n  title   = {Real-Time Position Control of {DC} Motor using {PID} and Fuzzy Logic Controller},\n  author  = {Gupta, Abhishek and Panda, Subrat Prasad},\n  type    = {B.Tech. Final Year Project},\n  school  = {National Institute of Technology Silchar},\n  year    = {2016}\n}",
     "tag_slugs": ""
   }
 ]

@@ -8,7 +8,7 @@ Writes _data/publications.json, talks.json and pub_tags.json. Entry types:
     @journal      (= @article)        @workshop     (= @misc)
     @conference   (= @inproceedings)  @talk         -> talks page
     @underreview  (= @unpublished)    listed without a venue (double-blind)
-    @mastersthesis, @phdthesis, @techreport -> "technical reports" section
+    @mastersthesis, @phdthesis (thesis), @techreport (report): venue = type, school/institution
 
 Optional link fields (ignored by BibTeX, so the LaTeX CV is unaffected):
     url, doi, arxiv, pdf, code, project, slides, video, poster
@@ -124,10 +124,10 @@ def clean_bibtex(raw):
 
 def to_item(e):
     kind = KINDS.get(e["_type"], "workshop")
-    status = {"preprint": "review", "thesis": "report", "report": "report"}.get(kind, "published")
+    status = "review" if kind == "preprint" else "published"
     if status == "review":
         venue = ""
-    elif status == "report":  # e.g. "M.Tech. Dissertation, Indian Statistical Institute, Kolkata"
+    elif kind in ("thesis", "report"):  # e.g. "M.Tech. Dissertation, Indian Statistical Institute, Kolkata"
         venue = ", ".join(delatex(e[f]) for f in ("type", "school", "institution") if e.get(f))
     else:
         venue = delatex(e.get("journal") or e.get("booktitle") or e.get("howpublished") or e.get("publisher") or "")

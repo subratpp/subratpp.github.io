@@ -28,16 +28,6 @@ wide: true
 </details>
 {%- endfor %}
 </section>
-
-{%- assign reports = site.data.publications | where: "status", "report" -%}
-{%- if reports.size > 0 %}
-<section class="pubs-reports">
-<h2 class="section">technical reports</h2>
-<ul class="pubs">
-  {%- for p in reports %}{% include pub.html pub=p show_year=true %}{% endfor %}
-</ul>
-</section>
-{%- endif %}
 </div>
 
 <script>

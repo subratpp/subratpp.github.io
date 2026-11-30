@@ -4,8 +4,8 @@
 %   @workshop     workshop paper / abstract (howpublished = {...})
 %   @talk         talk, tutorial, lecture   (howpublished = {...})
 %   @underreview  under review: NO venue, keeps it double-blind
-%   @mastersthesis / @phdthesis / @techreport  -> "technical reports" section
-%                 (type = {...}, school/institution = {...})
+%   @mastersthesis / @phdthesis  thesis, listed under its year (type = {...}, school = {...})
+%   @techreport   technical report (type = {...}, institution = {...})
 % Optional link fields: url, doi, arxiv, pdf, code, project, slides, video, poster
 % Tags for the publications filter: keywords = {RL, Neurosymbolic, ...}
 % The standard types (@article, @inproceedings, @misc, @unpublished) still work too.
@@ -138,7 +138,7 @@
   note         = {}
 }
 
-%%% TECHNICAL REPORTS & THESES
+%%% THESES
 %%%%%%%%%%%%%%%
 @mastersthesis{panda2021mtech,
   pdf     = {/files/subrat_masters_thesis.pdf},
@@ -149,13 +149,13 @@
   year    = {2021}
 }
 
-@techreport{panda2016btech,
-  pdf         = {/files/subrat_bachelors_thesis.pdf},
-  title       = {Real-Time Position Control of {DC} Motor using {PID} and Fuzzy Logic Controller},
-  author      = {Gupta, Abhishek and Panda, Subrat Prasad},
-  type        = {B.Tech. Project Report},
-  institution = {National Institute of Technology Silchar},
-  year        = {2016}
+@mastersthesis{panda2016btech,
+  pdf     = {/files/subrat_bachelors_thesis.pdf},
+  title   = {Real-Time Position Control of {DC} Motor using {PID} and Fuzzy Logic Controller},
+  author  = {Gupta, Abhishek and Panda, Subrat Prasad},
+  type    = {B.Tech. Final Year Project},
+  school  = {National Institute of Technology Silchar},
+  year    = {2016}
 }
 
 %%% TALKS
