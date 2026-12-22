@@ -1,5 +1,35 @@
 [
   {
+    "key": "crioc",
+    "title": "CriOC: Criticality-Balanced Option-Critic via Distributional RL",
+    "authors": [
+      {
+        "name": "Subrat Prasad Panda",
+        "me": true
+      },
+      {
+        "name": "Mohit Prashant",
+        "me": false
+      },
+      {
+        "name": "Arvind Easwaran",
+        "me": false
+      }
+    ],
+    "venue": "AAMAS (Findings)",
+    "year": 2027,
+    "kind": "conference",
+    "status": "published",
+    "note": "",
+    "tags": [
+      "RL",
+      "Hierarchical RL"
+    ],
+    "links": [],
+    "bibtex": "@inproceedings{crioc,\n  title   = {CriOC: Criticality-Balanced Option-Critic via Distributional {RL}},\n  author  = {Panda, Subrat Prasad and Prashant, Mohit and Easwaran, Arvind},\n  booktitle = {AAMAS (Findings)},\n  year    = {2027}\n}",
+    "tag_slugs": "rl hierarchical-rl"
+  },
+  {
     "key": "panda2027_abstract_nesy",
     "title": "Neurosymbolic Learning of Interpretable Abstraction in Reinforcement Learning",
     "authors": [
@@ -30,38 +60,8 @@
     "tag_slugs": "neurosymbolic rl"
   },
   {
-    "key": "panda2027b",
-    "title": "Critical Option-Critic via Distributional RL",
-    "authors": [
-      {
-        "name": "Subrat Prasad Panda",
-        "me": true
-      },
-      {
-        "name": "Mohit Prashant",
-        "me": false
-      },
-      {
-        "name": "Arvind Easwaran",
-        "me": false
-      }
-    ],
-    "venue": "",
-    "year": 2027,
-    "kind": "preprint",
-    "status": "review",
-    "note": "",
-    "tags": [
-      "RL",
-      "Hierarchical RL"
-    ],
-    "links": [],
-    "bibtex": "@unpublished{panda2027b,\n  title   = {Critical Option-Critic via Distributional {RL}},\n  author  = {Panda, Subrat Prasad and Prashant, Mohit and Easwaran, Arvind},\n    year    = {2027}\n}",
-    "tag_slugs": "rl hierarchical-rl"
-  },
-  {
     "key": "panda2027a",
-    "title": "Learning Abstractions for the Safety Verification of RL Policies",
+    "title": "Learning Oblique Abstractions for the Safety Verification of Oblique DT Policies",
     "authors": [
       {
         "name": "Subrat Prasad Panda",
@@ -94,8 +94,13 @@
       "Neurosymbolic",
       "RL"
     ],
-    "links": [],
-    "bibtex": "@unpublished{panda2027a,\n  title   = {Learning Abstractions for the Safety Verification of RL Policies},\n  author  = {Panda, Subrat Prasad and Yuke, Liao and Genest, Blaise and Zikelic, Djordje and Easwaran, Arvind},\n    year    = {2027}\n}",
+    "links": [
+      {
+        "label": "paper",
+        "href": "https://openreview.net/forum?id=pYmVMOMjqJ"
+      }
+    ],
+    "bibtex": "@unpublished{panda2027a,\n  title   = {Learning Oblique Abstractions for the Safety Verification of Oblique DT Policies},\n  author  = {Panda, Subrat Prasad and Yuke, Liao and Genest, Blaise and Zikelic, Djordje and Easwaran, Arvind},\n  year    = {2027},\n  url = {https://openreview.net/forum?id=pYmVMOMjqJ}\n}",
     "tag_slugs": "verification neurosymbolic rl"
   },
   {
@@ -138,7 +143,7 @@
     "tag_slugs": "neurosymbolic rl"
   },
   {
-    "key": "panda2026a",
+    "key": "ink_bwts",
     "title": "Neurosymbolic Reasoning with Incremental Knowledge for Sample Efficient Hierarchical Reinforcement Learning",
     "authors": [
       {
@@ -176,7 +181,7 @@
         "href": "https://github.com/CPS-research-group/ink_bwts"
       }
     ],
-    "bibtex": "@inproceedings{panda2026a,\n  title   = {Neurosymbolic Reasoning with Incremental Knowledge for Sample Efficient Hierarchical Reinforcement Learning},\n  author  = {Panda, Subrat Prasad and Genest, Blaise and Easwaran, Arvind},\n  booktitle = {ECML-PKDD},\n  year    = {2026}\n}",
+    "bibtex": "@inproceedings{ink_bwts,\n  title   = {Neurosymbolic Reasoning with Incremental Knowledge for Sample Efficient Hierarchical Reinforcement Learning},\n  author  = {Panda, Subrat Prasad and Genest, Blaise and Easwaran, Arvind},\n  booktitle = {ECML-PKDD},\n  year    = {2026}\n}",
     "tag_slugs": "rl hierarchical-rl neurosymbolic planning knowledge"
   },
   {
