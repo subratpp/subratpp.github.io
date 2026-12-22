@@ -424,7 +424,8 @@ pre { background: var(--code-bg); padding: 1rem; border-radius: 6px; overflow-x:
     max-height: calc(100vh - 3rem); overflow-y: auto; scrollbar-width: thin;
     padding-left: 1.5rem; border-left: 1px solid var(--faint);
   }
-  .pubs-layout h2.section:first-child { margin-top: 0; }
+  .pubs-layout > section > h2.section:first-child,
+  .pubs-published > .pub-kind:first-child > h2.section { margin-top: 0; }
   .pubs-review .pub-title { font-size: .92rem; }
   .pubs-review .pub-authors { font-size: .82rem; }
   .side .tag-filter button { white-space: nowrap; }
