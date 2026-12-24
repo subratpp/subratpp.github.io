@@ -1,4 +1,4 @@
-# Colour for each publication tag (bib `keywords`). Options: teal, violet, rose, blue, amber, green, fuchsia, slate.
+# Colour for each publication tag (bib `keywords`). Options: teal, violet, rose, blue, amber, green, fuchsia, orange, lime, slate.
 # Tags not listed here are slate.
 RL: teal
 Neurosymbolic: violet
@@ -8,3 +8,5 @@ Hierarchical RL: amber
 Knowledge: green
 Planning: slate
 LLM: fuchsia
+Safety: orange
+Interpretability: lime

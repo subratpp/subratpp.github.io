@@ -23,11 +23,12 @@
     "note": "",
     "tags": [
       "RL",
-      "Hierarchical RL"
+      "Hierarchical RL",
+      "Safety"
     ],
     "links": [],
     "bibtex": "@inproceedings{crioc,\n  title   = {CriOC: Criticality-Balanced Option-Critic via Distributional {RL}},\n  author  = {Panda, Subrat Prasad and Prashant, Mohit and Easwaran, Arvind},\n  booktitle = {AAMAS (Findings)},\n  year    = {2027}\n}",
-    "tag_slugs": "rl hierarchical-rl"
+    "tag_slugs": "rl hierarchical-rl safety"
   },
   {
     "key": "panda2027_aaai_gsr_vlm",
@@ -78,11 +79,12 @@
     "note": "",
     "tags": [
       "Neurosymbolic",
+      "Interpretability",
       "RL"
     ],
     "links": [],
     "bibtex": "@misc{panda2027_abstract_nesy,\n  title   = {Neurosymbolic Learning of Interpretable Abstraction in Reinforcement Learning},\n  author  = {Panda, Subrat Prasad and Genest, Blaise and Easwaran, Arvind},\n  year    = {2027},\n  howpublished = {AAAI 2027 (Student Abstract Track)}\n}",
-    "tag_slugs": "neurosymbolic rl"
+    "tag_slugs": "neurosymbolic interpretability rl"
   },
   {
     "key": "panda2027a",
@@ -116,6 +118,7 @@
     "note": "",
     "tags": [
       "Verification",
+      "Safety",
       "Neurosymbolic",
       "RL"
     ],
@@ -126,7 +129,7 @@
       }
     ],
     "bibtex": "@unpublished{panda2027a,\n  title   = {Learning Oblique Abstractions for the Safety Verification of Oblique DT Policies},\n  author  = {Panda, Subrat Prasad and Yuke, Liao and Genest, Blaise and Zikelic, Djordje and Easwaran, Arvind},\n  year    = {2027},\n  url = {https://openreview.net/forum?id=pYmVMOMjqJ}\n}",
-    "tag_slugs": "verification neurosymbolic rl"
+    "tag_slugs": "verification safety neurosymbolic rl"
   },
   {
     "key": "panda2025jmlr",
@@ -152,6 +155,7 @@
     "note": "",
     "tags": [
       "Neurosymbolic",
+      "Interpretability",
       "RL"
     ],
     "links": [
@@ -165,7 +169,7 @@
       }
     ],
     "bibtex": "@article{panda2025jmlr,\n  url     = {http://jmlr.org/papers/v27/25-2047.html},\n  title   = {Approximation-Free Differentiable Oblique Decision Trees},\n  author  = {Panda, Subrat Prasad and Genest, Blaise and Easwaran, Arvind},\n  journal = {Journal of Machine Learning Research (JMLR)},\n  volume  = {27},\n  year    = {2026}\n}",
-    "tag_slugs": "neurosymbolic rl"
+    "tag_slugs": "neurosymbolic interpretability rl"
   },
   {
     "key": "ink_bwts",
@@ -233,7 +237,8 @@
     "note": "",
     "tags": [
       "RL",
-      "Neurosymbolic"
+      "Neurosymbolic",
+      "Interpretability"
     ],
     "links": [
       {
@@ -242,7 +247,7 @@
       }
     ],
     "bibtex": "@misc{panda2025programmatic,\n  url          = {https://openreview.net/forum?id=S27okPWTtk},\n  title        = {Programmatic Reinforcement Learning for Trustworthy Microgrid Management},\n  author       = {Panda, Subrat Prasad and Genest, Blaise and Easwaran, Arvind},\n  year         = {2025},\n  howpublished = {AI4X International Conference},\n  note         = {}\n}",
-    "tag_slugs": "rl neurosymbolic"
+    "tag_slugs": "rl neurosymbolic interpretability"
   },
   {
     "key": "panda2024methods",
@@ -314,7 +319,9 @@
     "note": "",
     "tags": [
       "Neurosymbolic",
-      "RL"
+      "Interpretability",
+      "RL",
+      "Safety"
     ],
     "links": [
       {
@@ -335,7 +342,7 @@
       }
     ],
     "bibtex": "@inproceedings{dtsemnet,\n  title = {Vanilla Gradient Descent for Oblique Decision Trees},\n  url = {http://dx.doi.org/10.3233/FAIA240607},\n  DOI = {10.3233/faia240607},\n  booktitle = {European Conference on Artificial Intelligence (ECAI)},\n  publisher = {IOS Press},\n  author = {Panda,  Subrat Prasad and Genest,  Blaise and Easwaran,  Arvind and Suganthan,  Ponnuthurai Nagaratnam},\n  year = {2024},\n  month = oct \n}",
-    "tag_slugs": "neurosymbolic rl"
+    "tag_slugs": "neurosymbolic interpretability rl safety"
   },
   {
     "key": "panda2021user",

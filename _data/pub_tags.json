@@ -10,6 +10,11 @@
     "count": 5
   },
   {
+    "name": "Interpretability",
+    "slug": "interpretability",
+    "count": 4
+  },
+  {
     "name": "Edge AI",
     "slug": "edge-ai",
     "count": 3
@@ -17,6 +22,11 @@
   {
     "name": "Hierarchical RL",
     "slug": "hierarchical-rl",
+    "count": 2
+  },
+  {
+    "name": "Safety",
+    "slug": "safety",
     "count": 2
   },
   {

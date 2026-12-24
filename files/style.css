@@ -159,6 +159,8 @@ th, td { border-bottom: 1px solid var(--faint); padding: .4rem .6rem; text-align
 .c-amber  { --c: #b45309; --c-soft: #fdf3e2; }
 .c-green  { --c: #15803d; --c-soft: #e7f6ec; }
 .c-fuchsia { --c: #a21caf; --c-soft: #fbeafd; }
+.c-orange { --c: #c2410c; --c-soft: #fdede3; }
+.c-lime   { --c: #4d7c0f; --c-soft: #eef6e0; }
 /* area colours (dark) */
 :root[data-theme="dark"] .c-teal   { --c: #5eead4; --c-soft: #15302d; }
 :root[data-theme="dark"] .c-violet { --c: #c4b5fd; --c-soft: #2a2140; }
@@ -168,6 +170,8 @@ th, td { border-bottom: 1px solid var(--faint); padding: .4rem .6rem; text-align
 :root[data-theme="dark"] .c-amber  { --c: #fcd34d; --c-soft: #2c2313; }
 :root[data-theme="dark"] .c-green  { --c: #86efac; --c-soft: #173023; }
 :root[data-theme="dark"] .c-fuchsia { --c: #f0abfc; --c-soft: #33183a; }
+:root[data-theme="dark"] .c-orange { --c: #fdba74; --c-soft: #35200f; }
+:root[data-theme="dark"] .c-lime   { --c: #bef264; --c-soft: #26300f; }
 @media (max-width: 560px) {
   .interests dl { grid-template-columns: 1fr; gap: .2rem; }
   .interests dd { margin-bottom: .6rem; }
