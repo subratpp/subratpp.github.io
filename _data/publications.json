@@ -30,6 +30,31 @@
     "tag_slugs": "rl hierarchical-rl"
   },
   {
+    "key": "panda2027_aaai_gsr_vlm",
+    "title": "Does Zooming In Move the Camera? Testing the Focal-Length Invariance of Metric Spatial Answers in Vision-Language Models",
+    "authors": [
+      {
+        "name": "Subrat Prasad Panda",
+        "me": true
+      },
+      {
+        "name": "Ankit Singh",
+        "me": false
+      }
+    ],
+    "venue": "AAAI 2027 (GSR-VLM Workshop)",
+    "year": 2027,
+    "kind": "workshop",
+    "status": "published",
+    "note": "",
+    "tags": [
+      "LLM"
+    ],
+    "links": [],
+    "bibtex": "@misc{panda2027_aaai_gsr_vlm,\n  title   = {Does Zooming In Move the Camera? Testing the Focal-Length Invariance of Metric Spatial Answers in Vision-Language Models},\n  author  = {Panda, Subrat Prasad and Singh, Ankit},\n  year    = {2027},\n  howpublished = {AAAI 2027 (GSR-VLM Workshop)}\n}",
+    "tag_slugs": "llm"
+  },
+  {
     "key": "panda2027_abstract_nesy",
     "title": "Neurosymbolic Learning of Interpretable Abstraction in Reinforcement Learning",
     "authors": [

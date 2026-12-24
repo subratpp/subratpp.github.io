@@ -25,6 +25,11 @@
     "count": 1
   },
   {
+    "name": "LLM",
+    "slug": "llm",
+    "count": 1
+  },
+  {
     "name": "Planning",
     "slug": "planning",
     "count": 1
