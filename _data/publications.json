@@ -87,6 +87,37 @@
     "tag_slugs": "neurosymbolic interpretability rl"
   },
   {
+    "key": "panda2027b",
+    "title": "Neurosymbolic Zero-Shot Steering for Safer Planning in Embodied Agents",
+    "authors": [
+      {
+        "name": "Pratham Mehra",
+        "me": false
+      },
+      {
+        "name": "Subrat Prasad Panda",
+        "me": true
+      },
+      {
+        "name": "Arvind Easwaran",
+        "me": false
+      }
+    ],
+    "venue": "",
+    "year": 2027,
+    "kind": "preprint",
+    "status": "review",
+    "note": "",
+    "tags": [
+      "Safety",
+      "Neurosymbolic",
+      "LLM"
+    ],
+    "links": [],
+    "bibtex": "@unpublished{panda2027b,\n  title   = {Neurosymbolic Zero-Shot Steering for Safer Planning in Embodied Agents},\n  author  = {Mehra, Pratham and Panda, Subrat Prasad and Easwaran, Arvind},\n  year    = {2027}\n}",
+    "tag_slugs": "safety neurosymbolic llm"
+  },
+  {
     "key": "panda2027a",
     "title": "Learning Oblique Abstractions for the Safety Verification of Oblique DT Policies",
     "authors": [
